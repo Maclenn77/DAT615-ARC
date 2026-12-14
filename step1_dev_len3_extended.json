@@ -1,0 +1,244 @@
+[
+  {
+    "id": "007bbfb7",
+    "status": "not found",
+    "program": null,
+    "n_tried": 23791,
+    "seconds": 1.029254209017381
+  },
+  {
+    "id": "0520fde7",
+    "status": "solved",
+    "program": [
+      "and_lr",
+      "recolour_2"
+    ],
+    "n_tried": 585,
+    "seconds": 0.013122917036525905
+  },
+  {
+    "id": "1e0a9b12",
+    "status": "solved",
+    "program": [
+      "gravity_down"
+    ],
+    "n_tried": 24,
+    "seconds": 0.0004279169952496886
+  },
+  {
+    "id": "22233c11",
+    "status": "not found",
+    "program": null,
+    "n_tried": 16354,
+    "seconds": 0.5142510840087198
+  },
+  {
+    "id": "25d8a9c8",
+    "status": "not found",
+    "program": null,
+    "n_tried": 6845,
+    "seconds": 0.3984039999777451
+  },
+  {
+    "id": "28bf18c6",
+    "status": "solved",
+    "program": [
+      "crop",
+      "tile_1x2"
+    ],
+    "n_tried": 563,
+    "seconds": 0.01029833301436156
+  },
+  {
+    "id": "31aa019c",
+    "status": "not found",
+    "program": null,
+    "n_tried": 24124,
+    "seconds": 0.7524356250069104
+  },
+  {
+    "id": "3618c87e",
+    "status": "not found",
+    "program": null,
+    "n_tried": 18500,
+    "seconds": 0.3987992920447141
+  },
+  {
+    "id": "3906de3d",
+    "status": "solved",
+    "program": [
+      "gravity_up"
+    ],
+    "n_tried": 25,
+    "seconds": 0.0008117499528452754
+  },
+  {
+    "id": "3c9b0459",
+    "status": "solved",
+    "program": [
+      "rot180"
+    ],
+    "n_tried": 2,
+    "seconds": 4.8333953600376844e-05
+  },
+  {
+    "id": "496994bd",
+    "status": "not found",
+    "program": null,
+    "n_tried": 9028,
+    "seconds": 0.1544894580147229
+  },
+  {
+    "id": "6430c8c4",
+    "status": "solved",
+    "program": [
+      "or_ud",
+      "invert",
+      "recolour_3"
+    ],
+    "n_tried": 18383,
+    "seconds": 0.657086499966681
+  },
+  {
+    "id": "67e8384a",
+    "status": "solved",
+    "program": [
+      "mirror_lr",
+      "mirror_ud"
+    ],
+    "n_tried": 419,
+    "seconds": 0.008181000011973083
+  },
+  {
+    "id": "6c434453",
+    "status": "not found",
+    "program": null,
+    "n_tried": 23384,
+    "seconds": 0.5425554170506075
+  },
+  {
+    "id": "6d0aefbc",
+    "status": "solved",
+    "program": [
+      "mirror_lr"
+    ],
+    "n_tried": 11,
+    "seconds": 0.00011583301238715649
+  },
+  {
+    "id": "6e19193c",
+    "status": "not found",
+    "program": null,
+    "n_tried": 20424,
+    "seconds": 0.39317845803452656
+  },
+  {
+    "id": "6f8cd79b",
+    "status": "not found",
+    "program": null,
+    "n_tried": 1739,
+    "seconds": 0.039415541978087276
+  },
+  {
+    "id": "74dd1130",
+    "status": "solved",
+    "program": [
+      "transpose"
+    ],
+    "n_tried": 6,
+    "seconds": 6.737501826137304e-05
+  },
+  {
+    "id": "77fdfe62",
+    "status": "not found",
+    "program": null,
+    "n_tried": 21793,
+    "seconds": 1.2497390410280786
+  },
+  {
+    "id": "8d5021e8",
+    "status": "not found",
+    "program": null,
+    "n_tried": 21164,
+    "seconds": 0.27523058297811076
+  },
+  {
+    "id": "8f2ea7aa",
+    "status": "not found",
+    "program": null,
+    "n_tried": 19055,
+    "seconds": 0.43652375001693144
+  },
+  {
+    "id": "9565186b",
+    "status": "not found",
+    "program": null,
+    "n_tried": 6845,
+    "seconds": 0.4039563749684021
+  },
+  {
+    "id": "99b1bc43",
+    "status": "solved",
+    "program": [
+      "xor_ud",
+      "recolour_3"
+    ],
+    "n_tried": 771,
+    "seconds": 0.028204625006765127
+  },
+  {
+    "id": "a9f96cdd",
+    "status": "not found",
+    "program": null,
+    "n_tried": 16021,
+    "seconds": 0.2525075410376303
+  },
+  {
+    "id": "b230c067",
+    "status": "not found",
+    "program": null,
+    "n_tried": 24716,
+    "seconds": 0.8436953329946846
+  },
+  {
+    "id": "c59eb873",
+    "status": "solved",
+    "program": [
+      "scale_2"
+    ],
+    "n_tried": 13,
+    "seconds": 0.00014225003542378545
+  },
+  {
+    "id": "d037b0a7",
+    "status": "not found",
+    "program": null,
+    "n_tried": 20239,
+    "seconds": 0.24320466700010002
+  },
+  {
+    "id": "d90796e8",
+    "status": "not found",
+    "program": null,
+    "n_tried": 25826,
+    "seconds": 0.418000083998777
+  },
+  {
+    "id": "e8593010",
+    "status": "not found",
+    "program": null,
+    "n_tried": 22903,
+    "seconds": 2.806661874987185
+  },
+  {
+    "id": "f25ffba3",
+    "status": "solved",
+    "program": [
+      "flip_ud",
+      "crop",
+      "mirror_ud"
+    ],
+    "n_tried": 5266,
+    "seconds": 0.0774096249951981
+  }
+]
